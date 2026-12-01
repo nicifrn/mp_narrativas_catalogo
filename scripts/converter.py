@@ -2,13 +2,22 @@ import csv
 import json
 import sys
 
+def converter_linha(linha):
+    """Recebe um dicionário com os textos do CSV e devolve o dicionário convertido."""
+    narrativa = dict(linha)
+    narrativa["id"] = int(linha["id"])
+    narrativa["ano_fonte"] = int(linha["ano_fonte"]) if linha["ano_fonte"] else None
+    narrativa["url_fonte"] = linha["url_fonte"] if linha["url_fonte"] else None
+    partes = linha["palavras_chave"].split(";")
+    narrativa["palavras_chave"] = [p.strip() for p in partes if p.strip()]
+    return narrativa
 
 def ler_csv(caminho):
     narrativas = []
     with open(caminho, encoding="utf-8") as arquivo:
         for linha in csv.DictReader(arquivo):
             limpa = {coluna: valor.strip() for coluna, valor in linha.items()}
-            narrativas.append(limpa)
+            narrativas.append(converter_linha(limpa))
     return narrativas
 
 
