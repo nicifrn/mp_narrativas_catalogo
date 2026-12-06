@@ -21,6 +21,24 @@ def conferir_vazios(numero, linha, erros):
             erros.append((numero, coluna, "vazio"))
 
 
+def conferir_inteiros(numero, linha, erros):
+    for coluna in ["id", "ano_fonte"]:
+        valor = linha[coluna].strip()
+
+        if valor == "":
+            continue
+
+        try:
+            inteiro = int(valor)
+        except ValueError:
+            erros.append((numero, coluna, "nao_inteiro"))
+            continue
+
+        if coluna == "ano_fonte":
+            if inteiro < 1500 or inteiro > 2026:
+                erros.append((numero, coluna, "fora_da_faixa"))
+
+
 def validar(caminho):
     total = 0
     erros = []
@@ -35,6 +53,7 @@ def validar(caminho):
         for numero, linha in enumerate(leitor, start=2):
             total += 1
             conferir_vazios(numero, linha, erros)
+            conferir_inteiros(numero, linha, erros)
 
     return total, erros
 
