@@ -14,6 +14,16 @@ OBRIGATORIAS = [
     "mesorregiao", "texto", "fonte", "licenca"
 ]
 
+LISTAS = {
+    "tipo": ["lenda", "conto", "causo", "mito", "cordel"],
+    "publico": ["infantil", "juvenil", "adulto", "livre"],
+    "mesorregiao": ["oeste", "central", "agreste", "leste"],
+    "licenca": [
+        "dominio_publico", "cc_by", "cc_by_sa",
+        "direitos_reservados", "desconhecida"
+    ]
+}
+
 
 def conferir_vazios(numero, linha, erros):
     for coluna in OBRIGATORIAS:
@@ -39,9 +49,38 @@ def conferir_inteiros(numero, linha, erros):
                 erros.append((numero, coluna, "fora_da_faixa"))
 
 
+def conferir_listas(numero, linha, erros):
+    for coluna, permitidos in LISTAS.items():
+        valor = linha[coluna].strip()
+
+        if valor == "":
+            continue
+
+        if valor not in permitidos:
+            erros.append((numero, coluna, "fora_da_lista"))
+
+
+def conferir_repetido(numero, linha, ids_vistos, erros):
+    valor = linha["id"].strip()
+
+    if valor == "":
+        return
+
+    try:
+        identificador = int(valor)
+    except ValueError:
+        return
+
+    if identificador in ids_vistos:
+        erros.append((numero, "id", "repetido"))
+    else:
+        ids_vistos.add(identificador)
+
+
 def validar(caminho):
     total = 0
     erros = []
+    ids_vistos = set()
 
     with open(caminho, "r", encoding="utf-8", newline="") as arquivo:
         leitor = csv.DictReader(arquivo)
@@ -54,6 +93,8 @@ def validar(caminho):
             total += 1
             conferir_vazios(numero, linha, erros)
             conferir_inteiros(numero, linha, erros)
+            conferir_listas(numero, linha, erros)
+            conferir_repetido(numero, linha, ids_vistos, erros)
 
     return total, erros
 
