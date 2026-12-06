@@ -1,6 +1,7 @@
 
 import csv
 import sys
+import os
 
 
 COLUNAS = [
@@ -99,6 +100,22 @@ def validar(caminho):
     return total, erros
 
 
+def gravar_relatorio(erros, caminho):
+    nome = os.path.splitext(os.path.basename(caminho))[0]
+    saida = os.path.join("resultados", f"erros_{nome}.csv")
+
+    os.makedirs("resultados", exist_ok=True)
+
+    with open(saida, "w", encoding="utf-8", newline="") as arquivo:
+        escritor = csv.writer(arquivo)
+        escritor.writerow(["linha", "coluna", "erro"])
+
+        for erro in erros:
+            escritor.writerow(erro)
+
+    return saida
+
+
 if len(sys.argv) != 2:
     print("Uso: python scripts/validar.py <arquivo.csv>")
     sys.exit(1)
@@ -111,3 +128,6 @@ for numero, coluna, erro in erros:
 
 print(f"Narrativas lidas: {total}")
 print(f"Erros encontrados: {len(erros)}")
+
+relatorio = gravar_relatorio(erros, caminho)
+print(f"Relatório salvo em: {relatorio}")
