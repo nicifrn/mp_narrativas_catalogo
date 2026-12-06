@@ -8,21 +8,27 @@ import matplotlib.pyplot as plt
 
 def calcular_estatisticas(caminho):
     total = 0
+    municipios = set()
     tipos = Counter()
+    publicos = Counter()
     mesorregioes = Counter()
+    licencas = Counter()
 
     with open(caminho, "r", encoding="utf-8", newline="") as arquivo:
         leitor = csv.DictReader(arquivo)
 
         for linha in leitor:
             total += 1
-            tipos[linha["tipo"]] += 1
-            mesorregioes[linha["mesorregiao"]] += 1
+            municipios.add(linha["municipio"].strip())
+            tipos[linha["tipo"].strip()] += 1
+            publicos[linha["publico"].strip()] += 1
+            mesorregioes[linha["mesorregiao"].strip()] += 1
+            licencas[linha["licenca"].strip()] += 1
 
-    return total, tipos, mesorregioes
+    return total, municipios, tipos, publicos, mesorregioes, licencas
 
 
-def gerar_grafico(contagem, titulo, eixo_x, nome, cor):
+def gerar_grafico(contagem, eixo_x, nome, cor):
     categorias = list(contagem.keys())
     quantidades = list(contagem.values())
 
@@ -30,7 +36,6 @@ def gerar_grafico(contagem, titulo, eixo_x, nome, cor):
 
     barras = plt.bar(categorias, quantidades, color=cor)
 
-    plt.title(titulo)
     plt.xlabel(eixo_x)
     plt.ylabel("Quantidade de narrativas")
     plt.bar_label(barras, padding=3)
@@ -39,10 +44,60 @@ def gerar_grafico(contagem, titulo, eixo_x, nome, cor):
 
     caminho = os.path.join("resultados", nome)
 
-    plt.savefig(caminho, dpi=150)
+    plt.savefig(caminho, dpi=150, bbox_inches="tight")
     plt.close()
 
     print(f"Gráfico salvo em: {caminho}")
+
+
+def adicionar_contagem(linhas, titulo, contagem, total):
+    linhas.append("")
+    linhas.append(titulo)
+
+    for categoria, quantidade in contagem.items():
+        percentual = quantidade / total * 100 if total > 0 else 0
+
+        linhas.append(
+            f"{categoria}: {quantidade} ({percentual:.1f}%)"
+        )
+
+
+def gerar_relatorio(total, municipios, tipos, publicos,
+                    mesorregioes, licencas):
+
+    linhas = [
+        "ESTATÍSTICAS DO CATÁLOGO DE NARRATIVAS DO RN",
+        "",
+        f"Total de narrativas: {total}",
+        f"Total de municípios diferentes: {len(municipios)}"
+    ]
+
+    adicionar_contagem(
+        linhas, "Narrativas por tipo:", tipos, total
+    )
+
+    adicionar_contagem(
+        linhas, "Narrativas por público:", publicos, total
+    )
+
+    adicionar_contagem(
+        linhas, "Narrativas por mesorregião:", mesorregioes, total
+    )
+
+    adicionar_contagem(
+        linhas, "Narrativas por licença:", licencas, total
+    )
+
+    conteudo = "\n".join(linhas)
+
+    print(conteudo)
+
+    caminho = os.path.join("resultados", "estatisticas.txt")
+
+    with open(caminho, "w", encoding="utf-8") as arquivo:
+        arquivo.write(conteudo + "\n")
+
+    print(f"\nRelatório salvo em: {caminho}")
 
 
 if len(sys.argv) != 2:
@@ -50,34 +105,28 @@ if len(sys.argv) != 2:
     sys.exit(1)
 
 caminho = sys.argv[1]
-total, tipos, mesorregioes = calcular_estatisticas(caminho)
 
-print(f"Total de narrativas: {total}")
-
-print("\nNarrativas por tipo:")
-for tipo, quantidade in tipos.items():
-    percentual = quantidade / total * 100
-    print(f"{tipo}: {quantidade} ({percentual:.1f}%)")
-
-print("\nNarrativas por mesorregião:")
-for mesorregiao, quantidade in mesorregioes.items():
-    percentual = quantidade / total * 100
-    print(f"{mesorregiao}: {quantidade} ({percentual:.1f}%)")
+total, municipios, tipos, publicos, mesorregioes, licencas = (
+    calcular_estatisticas(caminho)
+)
 
 os.makedirs("resultados", exist_ok=True)
 
+gerar_relatorio(
+    total, municipios, tipos, publicos,
+    mesorregioes, licencas
+)
+
 gerar_grafico(
     tipos,
-    "Narrativas por tipo",
     "Tipo de narrativa",
-    "narrativas_por_tipo.png",
+    "grafico_tipo.png",
     "steelblue"
 )
 
 gerar_grafico(
     mesorregioes,
-    "Narrativas por mesorregião",
     "Mesorregião",
-    "narrativas_por_mesorregiao.png",
+    "grafico_mesorregiao.png",
     "seagreen"
 )
