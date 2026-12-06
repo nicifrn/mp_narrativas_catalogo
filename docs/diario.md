@@ -86,3 +86,165 @@ Definir e documentar o formato do catálogo de narrativas populares do Rio Grand
 - Desenvolver o script `scripts/validar.py`.
 - Desenvolver o script `scripts/estatisticas.py`.
 - Gerar gráficos e relatórios sobre os dados coletados.
+
+---
+
+## Sprint 2 — 27/11/2026 a 03/12/2026
+
+### Objetivo
+
+Ampliar o catálogo para 20 narrativas populares reais do Rio Grande do Norte, desenvolver um validador de arquivos CSV, gerar estatísticas sobre os dados coletados e revisar os códigos desenvolvidos pelos integrantes da equipe.
+
+### Atividades realizadas
+
+- Criação da branch `feature/catalogo-validador`.
+- Pesquisa e cadastramento de mais 10 narrativas reais.
+- Diversificação dos tipos de narrativas cadastradas.
+- Atualização do arquivo `docs/fontes_consultadas.md`.
+- Exportação do catálogo completo para `dados/narrativas.csv`.
+- Criação do arquivo `dados/teste_validador.csv`, contendo oito narrativas e sete erros intencionais.
+- Desenvolvimento do script `scripts/validar.py`.
+- Implementação das cinco regras de validação: `vazio`, `nao_inteiro`, `fora_da_faixa`, `fora_da_lista` e `repetido`.
+- Implementação da conferência do cabeçalho do CSV.
+- Geração automática do relatório `resultados/erros_teste_validador.csv`.
+- Realização dos testes de funcionamento do validador.
+- Desenvolvimento do script `scripts/estatisticas.py`.
+- Cálculo das quantidades e dos percentuais por tipo, público, mesorregião e licença.
+- Contagem dos municípios diferentes.
+- Geração de dois gráficos de barras utilizando Matplotlib.
+- Geração do relatório `resultados/estatisticas.txt`.
+- Conferência manual da quantidade de lendas no Google Planilhas.
+- Registro das evidências dos testes.
+- Realização de commits durante o desenvolvimento.
+- Análise dos códigos do conversor e do verificador JSON desenvolvidos por Samuel.
+- Análise do código do gerador de narrativas fictícias desenvolvido por Gleidson.
+
+### Decisões tomadas
+
+- Manter as 12 colunas definidas na Sprint 1.
+- Separar o catálogo real dos arquivos utilizados para testes.
+- Utilizar funções para organizar o código e evitar repetições.
+- Utilizar o módulo `csv` para leitura e escrita dos arquivos.
+- Utilizar `Counter` para realizar as contagens das categorias.
+- Utilizar `set` para contabilizar os municípios sem duplicidades.
+- Registrar os erros encontrados em um CSV com as colunas `linha`, `coluna` e `erro`.
+- Utilizar gráficos de barras para representar as distribuições.
+- Remover os títulos internos dos gráficos para utilização posterior no RCC.
+- Realizar a revisão dos códigos dos colegas sem modificar suas branches.
+
+### Dificuldades encontradas e soluções adotadas
+
+| Dificuldade | Solução |
+|---|---|
+| Dificuldade para localizar narrativas de diferentes tipos. | Pesquisa em artigos, dissertações, livros e publicações culturais. |
+| Dificuldade para identificar as licenças de algumas fontes. | Utilização do valor `desconhecida`. |
+| Erro de função não definida durante o desenvolvimento do validador. | Inclusão da função de conferência dos números inteiros. |
+| Necessidade de registrar os erros encontrados pelo validador. | Implementação da geração automática de um relatório CSV. |
+| Necessidade de adequar os gráficos ao padrão solicitado. | Remoção dos títulos internos e atualização dos nomes dos arquivos. |
+| Extensão duplicada no nome de um arquivo de evidência. | Renomeação do arquivo e conferência dos nomes antes do commit. |
+| Pull Request do gerador ainda não aberto. | Revisão do código diretamente pela branch remota e preparação de um comentário para publicação posterior. |
+
+### Resultados alcançados
+
+- 20 narrativas reais cadastradas.
+- 12 municípios contemplados.
+- 4 mesorregiões contempladas.
+- 5 tipos de narrativas cadastrados.
+- 5 regras de validação implementadas.
+- 7 dos 7 erros intencionais identificados corretamente.
+- Leitura das três narrativas do arquivo `modelo.csv` sem erros de validação.
+- Teste de cabeçalho inválido realizado com sucesso.
+- Teste de execução sem argumentos realizado com sucesso.
+- 2 gráficos de barras gerados.
+- 1 relatório de estatísticas em TXT.
+- Análise dos códigos dos dois integrantes da equipe realizada.
+
+#### Distribuição por tipo
+
+| Tipo | Quantidade | Percentual |
+|---|---:|---:|
+| Lenda | 10 | 50% |
+| Conto | 3 | 15% |
+| Causo | 3 | 15% |
+| Mito | 2 | 10% |
+| Cordel | 2 | 10% |
+| Total | 20 | 100% |
+
+#### Distribuição por mesorregião
+
+| Mesorregião | Quantidade | Percentual |
+|---|---:|---:|
+| Leste | 9 | 45% |
+| Central | 2 | 10% |
+| Oeste | 7 | 35% |
+| Agreste | 2 | 10% |
+| Total | 20 | 100% |
+
+#### Distribuição por público
+
+| Público | Quantidade | Percentual |
+|---|---:|---:|
+| Livre | 10 | 50% |
+| Juvenil | 9 | 45% |
+| Infantil | 1 | 5% |
+| Adulto | 0 | 0% |
+| Total | 20 | 100% |
+
+#### Distribuição por licença
+
+| Licença | Quantidade | Percentual |
+|---|---:|---:|
+| desconhecida | 15 | 75% |
+| direitos_reservados | 4 | 20% |
+| cc_by | 1 | 5% |
+| Total | 20 | 100% |
+
+### Revisão dos integrantes da equipe
+
+#### Samuel — Conversor e verificador JSON
+
+Foi realizada a análise dos arquivos `scripts/converter.py` e `scripts/verificar_json.py` da branch `feature/conversor-verificador`.
+
+Os códigos apresentam compatibilidade com a estrutura do catálogo. Foram identificadas possibilidades de melhoria na conferência dos tipos dos dados e no código de saída do verificador quando são encontradas diferenças.
+
+#### Gleidson — Gerador de narrativas fictícias
+
+Foi realizada a análise do arquivo `scripts/gerar_fake.py` da branch `feature/gerador-base`.
+
+O gerador utiliza as 12 colunas e os valores permitidos definidos para o catálogo. Foram sugeridas melhorias relacionadas à quantidade configurável de narrativas, à utilização de uma semente aleatória e à inserção de erros intencionais acompanhados de um gabarito.
+
+A publicação da revisão permanece pendente, pois o Pull Request ainda não foi aberto.
+
+### Evidências registradas
+
+- `docs/evidencias/s2_teste_validador.png`
+- `docs/evidencias/s2_teste_estatisticas.png`
+- `docs/evidencias/s2_conferencia_manual.png`
+
+### Arquivos produzidos
+
+- `dados/narrativas.csv`
+- `dados/teste_validador.csv`
+- `scripts/validar.py`
+- `scripts/estatisticas.py`
+- `resultados/erros_teste_validador.csv`
+- `resultados/estatisticas.txt`
+- `resultados/grafico_tipo.png`
+- `resultados/grafico_mesorregiao.png`
+
+### Pendências
+
+- Confirmar a publicação da revisão do Pull Request do Samuel.
+- Publicar a revisão do Gleidson após a abertura do Pull Request.
+- Finalizar a documentação da Sprint 2.
+- Enviar a branch `feature/catalogo-validador` ao GitHub.
+- Abrir o Pull Request para a branch `develop`.
+
+### Próximos passos — Sprint 3
+
+- Executar o validador sobre o catálogo completo.
+- Realizar testes de integração com o conversor e o verificador JSON.
+- Realizar testes de integração com o gerador de narrativas fictícias.
+- Comparar os erros identificados pelo validador com o gabarito do gerador, quando disponível.
+- Registrar os resultados e as evidências dos testes de integração.
+- Organizar os resultados para utilização no RCC.
