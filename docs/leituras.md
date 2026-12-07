@@ -1,0 +1,41 @@
+
+# Fichamento das referências bibliográficas
+
+## BINDA; SILVA (2026)
+
+- Referência completa (ABNT): BINDA, Juliana Maria Waichert; SILVA, Luiz Carlos da. A preservação do patrimônio cultural imaterial: uma revisão bibliográfica sobre dispositivos culturais e a memória coletiva. Revista Brasileira de Preservação Digital, Campinas, v. 7, e026002, p. 1-27, 2026. DOI: 10.20396/rebpred.v7i00.20802.
+
+- Onde achei: https://doi.org/10.20396/rebpred.v7i00.20802
+
+- Ideia principal, com as minhas palavras: O patrimônio cultural imaterial é importante para a preservação da memória coletiva e da identidade cultural das comunidades. As tecnologias digitais podem contribuir para o registro e a divulgação das manifestações culturais, mas é necessário considerar desafios como a autenticidade das informações, os direitos autorais e a preservação dos registros ao longo do tempo.
+
+- Trecho que posso citar (com página): "Ao nos dedicarmos a preservar o PCI, estamos, em um mesmo movimento, zelando pela memória coletiva que dá sustentação a essas identidades" (p. 12).
+
+- Vou usar na seção: 1 (Introdução) e 2.1 (Narrativas populares e patrimônio cultural imaterial).
+
+
+## UNESCO (2003)
+
+- Referência completa (ABNT): UNESCO. Convenção para a Salvaguarda do Patrimônio Cultural Imaterial. Paris: UNESCO, 2003. 18 p.
+
+- Onde achei: Documento em português disponibilizado pelo IPHAN (UNESCO_2003.pdf).
+
+- Ideia principal, com as minhas palavras: O patrimônio cultural imaterial envolve tradições, conhecimentos e expressões culturais transmitidos entre gerações, contribuindo para a identidade das comunidades. A UNESCO reconhece as tradições orais como manifestações desse patrimônio e destaca a importância de medidas de identificação, documentação e preservação para garantir sua continuidade.
+
+- Trecho que posso citar (com página): "tradições e expressões orais, incluindo o idioma como veículo do patrimônio cultural imaterial" (p. 3, art. 2).
+
+- Vou usar na seção: 1 (Introdução) e 2.1 (Narrativas populares e patrimônio cultural imaterial).
+
+
+
+## SAYÃO; SALES (2012)
+
+- Referência completa (ABNT): SAYÃO, Luis Fernando; SALES, Luana Farias. Curadoria digital: um novo patamar para preservação de dados digitais de pesquisa. Informação & Sociedade: Estudos, João Pessoa, v. 22, n. 3, p. 179-191, set./dez. 2012.
+
+- Onde achei: https://periodicos.ufpb.br/index.php/ies/article/download/12224/8586
+
+- Ideia principal, com as minhas palavras: A curadoria digital envolve a gestão dos dados desde o seu planejamento, buscando garantir sua preservação, acesso, compreensão e reutilização ao longo do tempo. A utilização de metadados contribui para que as informações sejam organizadas e possam ser interpretadas por futuros usuários.
+
+- Trecho que posso citar (com página): "os objetos digitais nunca sobrevivem inercialmente como os seus equivalentes impressos" (p. 180).
+
+- Vou usar na seção: 1 (Introdução) e 2.2 (Acervos digitais e metadados).
