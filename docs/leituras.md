@@ -85,3 +85,17 @@
 
 - Vou usar na seção: 2.2 (Acervos digitais e metadados).
 
+
+## BRASIL (1998)
+
+- Referência completa (ABNT): BRASIL. Lei nº 9.610, de 19 de fevereiro de 1998. Altera, atualiza e consolida a legislação sobre direitos autorais e dá outras providências. Brasília, DF: Presidência da República, 1998. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l9610.htm. Acesso em: 8 dez. 2026.
+
+- Onde achei: https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+
+- Ideia principal, com as minhas palavras: A Lei de Direitos Autorais estabelece regras para a proteção e a utilização de obras intelectuais. Em regra, os direitos patrimoniais do autor permanecem protegidos por 70 anos, contados a partir de 1º de janeiro do ano seguinte ao seu falecimento. A lei também permite a citação de trechos de obras para fins de estudo, desde que sejam respeitados os limites necessários e identificados o autor e a origem da obra.
+
+- Trecho que posso citar: "na medida justificada para o fim a atingir, indicando-se o nome do autor e a origem da obra" (art. 46, inciso III).
+
+- Vou usar na seção: 1 (Introdução), 2.2 (Acervos digitais e metadados) e 3 (Metodologia).
+
+
