@@ -1,6 +1,10 @@
 import csv
 import os
 import random
+import sys
+
+SEMENTE = 42
+TAXA_ERRO = 0.1
 
 COLUNAS = ["id", "titulo", "tipo", "publico", "municipio", "mesorregiao",
            "texto", "palavras_chave", "fonte", "url_fonte", "ano_fonte", "licenca"]
@@ -79,14 +83,19 @@ def gerar_narrativa(numero):
     }
 
 
-QUANTIDADE = 20
+if len(sys.argv) != 2:
+    print("Uso: python scripts\\gerar_fake.py QUANTIDADE")
+    sys.exit(1)
+
+QUANTIDADE = int(sys.argv[1])
+random.seed(SEMENTE)
 
 narrativas = []
 for numero in range(1, QUANTIDADE + 1):
     narrativas.append(gerar_narrativa(numero))
 
 os.makedirs("dados/fake", exist_ok=True)
-caminho = "dados/fake/fake_20.csv"
+caminho = f"dados/fake/fake_{QUANTIDADE}.csv"
 
 with open(caminho, "w", encoding="utf-8", newline="") as arquivo:
     escritor = csv.DictWriter(arquivo, fieldnames=COLUNAS)
@@ -96,4 +105,3 @@ with open(caminho, "w", encoding="utf-8", newline="") as arquivo:
 
 print(f"Narrativas geradas: {QUANTIDADE}")
 print(f"Planilha: {caminho}")
-
