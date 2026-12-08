@@ -136,3 +136,16 @@
 - Trecho que posso citar (com página): "we define 'data quality' as data that are fit for use by data consumers." (p. 6).
 
 - Vou usar na seção: 1 (Introdução) e 2.4 (Qualidade de dados e validação).
+
+
+## BATINI; SCANNAPIECO (2006)
+
+- Referência completa (ABNT): BATINI, Carlo; SCANNAPIECO, Monica. Data Quality: Concepts, Methodologies and Techniques. Berlin, Heidelberg: Springer, 2006. DOI: 10.1007/3-540-33173-5.
+
+- Onde achei: Livro em formato PDF. Página oficial da editora: https://link.springer.com/book/10.1007/3-540-33173-5
+
+- Ideia principal, com as minhas palavras: A qualidade dos dados pode ser avaliada por diferentes dimensões, como exatidão, completude e consistência. A definição de regras e restrições permite identificar problemas relacionados à ausência de informações, aos valores fora dos limites estabelecidos e à repetição de identificadores.
+
+- Trecho que posso citar (com página): "Integrity constraints are properties that must be satisfied by all instances of a database schema." (p. 30).
+
+- Vou usar na seção: 2.4 (Qualidade de dados e validação).
