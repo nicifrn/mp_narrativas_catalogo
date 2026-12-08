@@ -58,3 +58,16 @@
   - Causo: "Narração curta, ger. falada".
   - Cordel: "Livreto ou folheto, ou a história nele impressa".
 - Vou usar na seção: 2.1 (Narrativas populares e patrimônio cultural imaterial).
+
+
+## DCMI (2012)
+
+- Referência completa (ABNT): DUBLIN CORE METADATA INITIATIVE (DCMI). Dublin Core Metadata Element Set, Version 1.1: Reference Description. 2012. Disponível em: https://www.dublincore.org/specifications/dublin-core/dces/. Acesso em: 7 dez. 2026.
+
+- Onde achei: https://www.dublincore.org/specifications/dublin-core/dces/
+
+- Ideia principal, com as minhas palavras: O Dublin Core apresenta 15 elementos que podem ser utilizados para descrever diferentes tipos de recursos. Esses elementos ajudam a padronizar a descrição das informações. Alguns deles possuem relação com os campos utilizados na planilha de narrativas populares, como título, fonte, licença, palavras-chave e município.
+
+- Trecho que posso citar: "A name given to the resource." (seção Title, sem paginação).
+
+- Vou usar na seção: 2.2 (Acervos digitais e metadados).
