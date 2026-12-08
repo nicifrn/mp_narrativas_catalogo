@@ -71,3 +71,17 @@
 - Trecho que posso citar: "A name given to the resource." (seção Title, sem paginação).
 
 - Vou usar na seção: 2.2 (Acervos digitais e metadados).
+
+
+## WILKINSON et al. (2016)
+
+- Referência completa (ABNT): WILKINSON, Mark D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, v. 3, artigo 160018, 2016. DOI: 10.1038/sdata.2016.18. Disponível em: https://doi.org/10.1038/sdata.2016.18. Acesso em: 7 dez. 2026.
+
+- Onde achei: https://www.nature.com/articles/sdata201618
+
+- Ideia principal, com as minhas palavras: Os princípios FAIR orientam a organização e a gestão dos dados para que eles sejam localizáveis, acessíveis, interoperáveis e reutilizáveis. A aplicação desses princípios facilita a busca, o acesso e a utilização das informações tanto por pessoas quanto por sistemas computacionais.
+
+- Trecho que posso citar (com página): "The elements of the FAIR Principles are related, but independent and separable." (p. 4).
+
+- Vou usar na seção: 2.2 (Acervos digitais e metadados).
+
