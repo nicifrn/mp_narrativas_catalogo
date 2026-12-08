@@ -39,3 +39,22 @@
 - Trecho que posso citar (com página): "os objetos digitais nunca sobrevivem inercialmente como os seus equivalentes impressos" (p. 180).
 
 - Vou usar na seção: 1 (Introdução) e 2.2 (Acervos digitais e metadados).
+
+
+## DICIONÁRIO CALDAS AULETE
+
+- Referências completas (ABNT):
+  - CAUSO. In: Dicionário Caldas Aulete. [S. l.]: Lexikon, [s. d.]. Disponível em: https://www.aulete.com.br/causo. Acesso em: 7 dez. 2026.
+  - CONTO. In: Dicionário Caldas Aulete. [S. l.]: Lexikon, [s. d.]. Disponível em: https://www.aulete.com.br/conto. Acesso em: 7 dez. 2026.
+  - CORDEL. In: Dicionário Caldas Aulete. [S. l.]: Lexikon, [s. d.]. Disponível em: https://www.aulete.com.br/cordel. Acesso em: 7 dez. 2026.
+  - LENDA. In: Dicionário Caldas Aulete. [S. l.]: Lexikon, [s. d.]. Disponível em: https://www.aulete.com.br/lenda. Acesso em: 7 dez. 2026.
+  - MITO. In: Dicionário Caldas Aulete. [S. l.]: Lexikon, [s. d.]. Disponível em: https://www.aulete.com.br/mito. Acesso em: 7 dez. 2026.
+- Onde achei: https://www.aulete.com.br/
+- Ideia principal, com as minhas palavras: As narrativas populares apresentam diferentes características relacionadas ao conteúdo, à forma de transmissão e à estrutura. As definições consultadas auxiliam na classificação das narrativas do catálogo em lenda, mito, conto, causo e cordel.
+- Trechos que posso citar (sem paginação):
+  - Lenda: "História fantasiosa acerca de personagens exemplares ou seres sobrenaturais e que faz parte da tradição de um povo".
+  - Mito: "Narrativa fantasiosa, simbólica, ger. com elementos sobrenaturais".
+  - Conto: "Narrativa falada ou escrita, breve e concisa".
+  - Causo: "Narração curta, ger. falada".
+  - Cordel: "Livreto ou folheto, ou a história nele impressa".
+- Vou usar na seção: 2.1 (Narrativas populares e patrimônio cultural imaterial).
