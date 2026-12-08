@@ -123,3 +123,16 @@
 - Trecho que posso citar (com página): "JavaScript Object Notation (JSON) is a text format for the serialization of structured data." (p. 3).
 
 - Vou usar na seção: 2.3 (Formatos de dados: CSV e JSON).
+
+
+## WANG; STRONG (1996)
+
+- Referência completa (ABNT): WANG, Richard Y.; STRONG, Diane M. Beyond Accuracy: What Data Quality Means to Data Consumers. Journal of Management Information Systems, v. 12, n. 4, p. 5-33, 1996. DOI: 10.1080/07421222.1996.11518099. Disponível em: https://courses.washington.edu/geog482/resource/14_Beyond_Accuracy.pdf. Acesso em: 8 dez. 2026.
+
+- Onde achei: https://courses.washington.edu/geog482/resource/14_Beyond_Accuracy.pdf
+
+- Ideia principal, com as minhas palavras: A qualidade dos dados não depende apenas da ausência de erros, mas também da sua adequação às necessidades de quem os utiliza. Os dados precisam ser confiáveis, completos de acordo com sua finalidade, bem representados e acessíveis aos usuários.
+
+- Trecho que posso citar (com página): "we define 'data quality' as data that are fit for use by data consumers." (p. 6).
+
+- Vou usar na seção: 1 (Introdução) e 2.4 (Qualidade de dados e validação).
