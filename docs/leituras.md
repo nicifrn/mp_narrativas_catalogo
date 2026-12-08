@@ -149,3 +149,16 @@
 - Trecho que posso citar (com página): "Integrity constraints are properties that must be satisfied by all instances of a database schema." (p. 30).
 
 - Vou usar na seção: 2.4 (Qualidade de dados e validação).
+
+
+## MYERS; BADGETT; SANDLER (2012)
+
+- Referência completa (ABNT): MYERS, Glenford J.; BADGETT, Tom; SANDLER, Corey. The Art of Software Testing. 3. ed. Hoboken: John Wiley & Sons, 2012.
+
+- Onde achei: https://user.ceng.metu.edu.tr/~e1451970/SQA/books/___The_Art_of_Software_Testing_3rd_Edition.pdf
+
+- Ideia principal, com as minhas palavras: Os testes de software têm como objetivo identificar erros nos programas e contribuir para sua confiabilidade. Para realizar um teste adequado, é importante definir previamente os resultados esperados, utilizar entradas válidas e inválidas e comparar os resultados obtidos com aqueles que eram esperados.
+
+- Trecho que posso citar (com página): "A necessary part of a test case is a definition of the expected output or result." (p. 13).
+
+- Vou usar na seção: 2.4 (Qualidade de dados e validação).
