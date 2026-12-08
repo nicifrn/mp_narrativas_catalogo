@@ -162,3 +162,16 @@
 - Trecho que posso citar (com página): "A necessary part of a test case is a definition of the expected output or result." (p. 13).
 
 - Vou usar na seção: 2.4 (Qualidade de dados e validação).
+
+
+## SOLTANA; SABETZADEH; BRIAND (2017)
+
+- Referência completa (ABNT): SOLTANA, Ghanem; SABETZADEH, Mehrdad; BRIAND, Lionel C. Synthetic Data Generation for Statistical Testing. In: IEEE/ACM INTERNATIONAL CONFERENCE ON AUTOMATED SOFTWARE ENGINEERING, 32., 2017, Urbana-Champaign. Proceedings [...]. IEEE, 2017. p. 872-882. DOI: 10.1109/ASE.2017.8115698.
+
+- Onde achei: https://orbilu.uni.lu/bitstream/10993/31878/1/ASE17.pdf
+
+- Ideia principal, com as minhas palavras: Os dados sintéticos podem ser utilizados em testes de software quando os dados reais são insuficientes ou possuem restrições de acesso. Os autores propõem uma abordagem para gerar dados artificiais que respeitem as regras de validade e apresentem características estatísticas semelhantes às dos dados reais.
+
+- Trecho que posso citar (com página): "For many systems, usage-based statistical testing involves generating synthetic test data." (p. 872).
+
+- Vou usar na seção: 2.4 (Qualidade de dados e validação).
