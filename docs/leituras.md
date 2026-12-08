@@ -99,3 +99,14 @@
 - Vou usar na seção: 1 (Introdução), 2.2 (Acervos digitais e metadados) e 3 (Metodologia).
 
 
+## SHAFRANOVICH (2005)
+
+- Referência completa (ABNT): SHAFRANOVICH, Yakov. Common Format and MIME Type for Comma-Separated Values (CSV) Files. RFC Editor, out. 2005. RFC 4180. Disponível em: https://www.rfc-editor.org/rfc/rfc4180. Acesso em: 8 dez. 2026.
+
+- Onde achei: https://www.rfc-editor.org/rfc/rfc4180
+
+- Ideia principal, com as minhas palavras: O CSV é um formato utilizado para armazenar e trocar dados entre diferentes programas de planilhas. Os registros são organizados em linhas, com campos separados por vírgulas. O arquivo pode apresentar um cabeçalho com os nomes dos campos. Quando um campo contém vírgulas, aspas duplas ou quebras de linha, ele deve ser delimitado por aspas duplas.
+
+- Trecho que posso citar (com página): "Each record is located on a separate line, delimited by a line break (CRLF)." (p. 2).
+
+- Vou usar na seção: 2.3 (Formatos de dados: CSV e JSON).
