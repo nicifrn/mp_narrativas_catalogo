@@ -6,6 +6,15 @@ import sys
 SEMENTE = 42
 TAXA_ERRO = 0.1
 
+OBRIGATORIAS_PARA_APAGAR = ["titulo", "tipo", "publico", "municipio",
+                            "mesorregiao", "texto", "fonte", "licenca"]
+
+COLUNAS_DE_LISTA = ["tipo", "publico", "mesorregiao", "licenca"]
+
+ANOS_INVALIDOS = ["mil novecentos", "19 50", "1950a", "s/d"]
+
+VALORES_FORA_DA_LISTA = ["historia", "fabula", "outro", "todos"]
+
 COLUNAS = ["id", "titulo", "tipo", "publico", "municipio", "mesorregiao",
            "texto", "palavras_chave", "fonte", "url_fonte", "ano_fonte", "licenca"]
 
@@ -82,6 +91,21 @@ def gerar_narrativa(numero):
         "licenca": random.choice(LICENCAS),
     }
 
+def inserir_erro(narrativa):
+    tipo_erro = random.choice(["vazio", "nao_inteiro", "fora_da_lista"])
+
+    if tipo_erro == "vazio":
+        coluna = random.choice(OBRIGATORIAS_PARA_APAGAR)
+        narrativa[coluna] = ""
+    elif tipo_erro == "nao_inteiro":
+        coluna = "ano_fonte"
+        narrativa[coluna] = random.choice(ANOS_INVALIDOS)
+    else:
+        coluna = random.choice(COLUNAS_DE_LISTA)
+        narrativa[coluna] = random.choice(VALORES_FORA_DA_LISTA)
+
+    return coluna, tipo_erro
+
 
 if len(sys.argv) != 2:
     print("Uso: python scripts\\gerar_fake.py QUANTIDADE")
@@ -91,11 +115,19 @@ QUANTIDADE = int(sys.argv[1])
 random.seed(SEMENTE)
 
 narrativas = []
+gabarito = []
+
 for numero in range(1, QUANTIDADE + 1):
-    narrativas.append(gerar_narrativa(numero))
+    narrativa = gerar_narrativa(numero)
+    if random.random() < TAXA_ERRO:
+        coluna, erro = inserir_erro(narrativa)
+        linha = numero + 1
+        gabarito.append((linha, coluna, erro))
+    narrativas.append(narrativa)
 
 os.makedirs("dados/fake", exist_ok=True)
 caminho = f"dados/fake/fake_{QUANTIDADE}.csv"
+caminho_gabarito = f"dados/fake/fake_{QUANTIDADE}_gabarito.csv"
 
 with open(caminho, "w", encoding="utf-8", newline="") as arquivo:
     escritor = csv.DictWriter(arquivo, fieldnames=COLUNAS)
@@ -103,5 +135,13 @@ with open(caminho, "w", encoding="utf-8", newline="") as arquivo:
     for narrativa in narrativas:
         escritor.writerow(narrativa)
 
+with open(caminho_gabarito, "w", encoding="utf-8", newline="") as arquivo:
+    escritor = csv.writer(arquivo)
+    escritor.writerow(["linha", "coluna", "erro"])
+    for item in gabarito:
+        escritor.writerow(item)
+
 print(f"Narrativas geradas: {QUANTIDADE}")
+print(f"Erros inseridos: {len(gabarito)}")
 print(f"Planilha: {caminho}")
+print(f"Gabarito: {caminho_gabarito}")
