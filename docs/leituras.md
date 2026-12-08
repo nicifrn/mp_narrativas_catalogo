@@ -110,3 +110,16 @@
 - Trecho que posso citar (com página): "Each record is located on a separate line, delimited by a line break (CRLF)." (p. 2).
 
 - Vou usar na seção: 2.3 (Formatos de dados: CSV e JSON).
+
+
+## BRAY (2017)
+
+- Referência completa (ABNT): BRAY, Tim (ed.). The JavaScript Object Notation (JSON) Data Interchange Format. RFC Editor, dez. 2017. RFC 8259. Disponível em: https://www.rfc-editor.org/rfc/rfc8259. Acesso em: 8 dez. 2026.
+
+- Onde achei: https://www.rfc-editor.org/rfc/rfc8259
+
+- Ideia principal, com as minhas palavras: O JSON é um formato textual utilizado para representar e compartilhar dados estruturados entre diferentes sistemas. As informações podem ser organizadas em objetos, formados por pares de chave e valor, e em listas. O formato permite representar diferentes tipos de dados, como textos, números, valores booleanos e valores nulos.
+
+- Trecho que posso citar (com página): "JavaScript Object Notation (JSON) is a text format for the serialization of structured data." (p. 3).
+
+- Vou usar na seção: 2.3 (Formatos de dados: CSV e JSON).
