@@ -201,3 +201,18 @@
 - Trecho que posso citar (sem paginação): "O propósito do acervo são relatos reais."
 
 - Vou usar na seção: 2.5 (Trabalhos relacionados).
+
+
+## BIBLIOTECA BRASILIANA GUITA E JOSÉ MINDLIN ([s. d.])
+
+- Referência completa (ABNT): BIBLIOTECA BRASILIANA GUITA E JOSÉ MINDLIN. BBM Digital. São Paulo: Universidade de São Paulo, [s. d.]. Disponível em: https://search.bbm.usp.br/pt-br/projetos-digitais-da-bbm/bbm-digital/. Acesso em: 8 dez. 2026.
+
+- Onde achei: https://search.bbm.usp.br/pt-br/projetos-digitais-da-bbm/bbm-digital/
+
+- Fonte complementar: BIBLIOTECA BRASILIANA GUITA E JOSÉ MINDLIN. Acervo Digital. São Paulo: Universidade de São Paulo, [s. d.]. Disponível em: https://digital.bbm.usp.br/handle/bbm/1. Acesso em: 8 dez. 2026.
+
+- Ideia principal, com as minhas palavras: A BBM Digital disponibiliza documentos relacionados à história, à literatura e à cultura brasileira. Seu acervo utiliza metadados, como título, autor, assunto e data de publicação, para facilitar a organização e a recuperação das informações.
+
+- Trecho que posso citar (sem paginação): "O usuário pode consultar o material no próprio site ou fazer o download das obras."
+
+- Vou usar na seção: 2.5 (Trabalhos relacionados).
