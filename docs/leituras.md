@@ -188,3 +188,16 @@
 - Trecho que posso citar (sem paginação): "Gerencie vocabulários (controlados ou não) que podem ser compartilhados por todas as suas coleções."
 
 - Vou usar na seção: 2.5 (Trabalhos relacionados).
+
+
+## MUSEU DA PESSOA ([s. d.])
+
+- Referência completa (ABNT): MUSEU DA PESSOA. Conte sua história: entre para o acervo do Museu da Pessoa. Disponível em: https://museudapessoa.org/noticias/o-museu/conte-sua-historia-tire-suas-duvidas/. Acesso em: 8 dez. 2026.
+
+- Onde achei: https://museudapessoa.org/noticias/o-museu/conte-sua-historia-tire-suas-duvidas/
+
+- Ideia principal, com as minhas palavras: O Museu da Pessoa permite o registro e a disponibilização de histórias de vida de maneira colaborativa. As histórias são identificadas por títulos e podem receber palavras-chave, fotografias, documentos e outros elementos complementares.
+
+- Trecho que posso citar (sem paginação): "O propósito do acervo são relatos reais."
+
+- Vou usar na seção: 2.5 (Trabalhos relacionados).
