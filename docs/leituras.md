@@ -175,3 +175,16 @@
 - Trecho que posso citar (com página): "For many systems, usage-based statistical testing involves generating synthetic test data." (p. 872).
 
 - Vou usar na seção: 2.4 (Qualidade de dados e validação).
+
+
+## TAINACAN ([s. d.])
+
+- Referência completa (ABNT): TAINACAN. Funcionalidades. [S. l.], [s. d.]. Disponível em: https://tainacan.org/funcionalidades/. Acesso em: 8 dez. 2026.
+
+- Onde achei: https://tainacan.org/funcionalidades/
+
+- Ideia principal, com as minhas palavras: O Tainacan permite organizar e disponibilizar acervos digitais por meio de coleções, metadados personalizáveis, filtros de busca e vocabulários controlados. Também oferece recursos de integração com outros sistemas e suporte ao padrão Dublin Core.
+
+- Trecho que posso citar (sem paginação): "Gerencie vocabulários (controlados ou não) que podem ser compartilhados por todas as suas coleções."
+
+- Vou usar na seção: 2.5 (Trabalhos relacionados).
