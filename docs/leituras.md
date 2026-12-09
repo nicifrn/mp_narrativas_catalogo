@@ -216,3 +216,16 @@
 - Trecho que posso citar (sem paginação): "O usuário pode consultar o material no próprio site ou fazer o download das obras."
 
 - Vou usar na seção: 2.5 (Trabalhos relacionados).
+
+
+## GIL (2017)
+
+- Referência completa (ABNT): GIL, Antonio Carlos. Como elaborar projetos de pesquisa. 6. ed. São Paulo: Atlas, 2017.
+
+- Onde achei: Livro em formato PDF (Como_Elaborar_Projetos_De_Pesquisa_6a_Ed.pdf).
+
+- Ideia principal, com as minhas palavras: As pesquisas podem ser classificadas de acordo com sua finalidade, seus objetivos e os métodos empregados. A pesquisa aplicada busca solucionar problemas práticos, enquanto a pesquisa descritiva procura descrever as características de uma população ou fenômeno. A pesquisa bibliográfica utiliza materiais já publicados, e a pesquisa documental utiliza documentos produzidos com diferentes finalidades.
+
+- Trecho que posso citar: "A pesquisa bibliográfica é elaborada com base em material já publicado." (seção 4.2).
+
+- Vou usar na seção: 3.1 (Classificação da pesquisa).
