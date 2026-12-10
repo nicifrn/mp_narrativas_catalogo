@@ -1,0 +1,8 @@
+linha,coluna,erro
+3,titulo,vazio
+4,ano_fonte,nao_inteiro
+5,ano_fonte,fora_da_faixa
+6,tipo,fora_da_lista
+7,licenca,vazio
+8,id,repetido
+9,mesorregiao,fora_da_lista

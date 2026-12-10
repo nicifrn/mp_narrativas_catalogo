@@ -1,0 +1,27 @@
+ESTATÍSTICAS DO CATÁLOGO DE NARRATIVAS DO RN
+
+Total de narrativas: 20
+Total de municípios diferentes: 12
+
+Narrativas por tipo:
+lenda: 10 (50.0%)
+conto: 3 (15.0%)
+causo: 3 (15.0%)
+mito: 2 (10.0%)
+cordel: 2 (10.0%)
+
+Narrativas por público:
+livre: 10 (50.0%)
+juvenil: 9 (45.0%)
+infantil: 1 (5.0%)
+
+Narrativas por mesorregião:
+leste: 9 (45.0%)
+central: 2 (10.0%)
+oeste: 7 (35.0%)
+agreste: 2 (10.0%)
+
+Narrativas por licença:
+desconhecida: 15 (75.0%)
+direitos_reservados: 4 (20.0%)
+cc_by: 1 (5.0%)
