@@ -1,0 +1,10 @@
+linha,coluna,erro
+4,ano_fonte,nao_inteiro
+23,licenca,fora_da_lista
+32,mesorregiao,fora_da_lista
+46,ano_fonte,nao_inteiro
+56,ano_fonte,nao_inteiro
+78,licenca,fora_da_lista
+79,ano_fonte,nao_inteiro
+92,publico,fora_da_lista
+93,ano_fonte,nao_inteiro

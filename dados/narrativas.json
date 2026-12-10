@@ -1,0 +1,395 @@
+[
+  {
+    "id": 1,
+    "titulo": "A Lenda do Carro Caído",
+    "tipo": "lenda",
+    "publico": "livre",
+    "municipio": "Extremoz",
+    "mesorregiao": "leste",
+    "texto": "\"O carro caiu na lagoa, com o carreiro, os bois, o galo e o sino.\" | \"E em noites de lua cheia\"",
+    "palavras_chave": [
+      "lagoa",
+      "sino",
+      "carro de bois",
+      "lua cheia"
+    ],
+    "fonte": "BATISTA, Elayne Karina Peres. Sagas educativas e brincações no Sertão de Extremoz. 2016. Dissertação (Mestrado em Educação) – Universidade Federal do Rio Grande do Norte, Natal, 2016. (p. 37)",
+    "url_fonte": "https://repositorio.ufrn.br/bitstream/123456789/22585/1/ElayneKarinaPeresBatista_DISSERT.pdf",
+    "ano_fonte": 2016,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 2,
+    "titulo": "O Sonho de Joaquim Honório",
+    "tipo": "lenda",
+    "publico": "livre",
+    "municipio": "Extremoz",
+    "mesorregiao": "leste",
+    "texto": "\"sonhou com tesouros escondidos sob o altar mor\" | \"fantasma de olhos azuis\"",
+    "palavras_chave": [
+      "sonho",
+      "fantasma",
+      "tesouro",
+      "igreja"
+    ],
+    "fonte": "BATISTA, Elayne Karina Peres. Sagas educativas e brincações no Sertão de Extremoz. 2016. Dissertação (Mestrado em Educação) – Universidade Federal do Rio Grande do Norte, Natal, 2016. p. 94-95. Citando Silva (2010, p. 81-82).",
+    "url_fonte": "https://repositorio.ufrn.br/bitstream/123456789/22585/1/ElayneKarinaPeresBatista_DISSERT.pdf",
+    "ano_fonte": 2016,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 3,
+    "titulo": "As Cobras da Lagoa",
+    "tipo": "lenda",
+    "publico": "juvenil",
+    "municipio": "Extremoz",
+    "mesorregiao": "leste",
+    "texto": "\"Os dois filhos se transformaram em duas cobras.\" | \"um lugar cheio de mistérios\"",
+    "palavras_chave": [
+      "cobras",
+      "lagoa",
+      "gêmeos",
+      "religião",
+      "mistério"
+    ],
+    "fonte": "BATISTA, Elayne Karina Peres. Sagas educativas e brincações no Sertão de Extremoz. 2016. Dissertação (Mestrado em Educação) – Universidade Federal do Rio Grande do Norte, Natal, 2016. p. 97. Citando Silva (2010, p. 87).",
+    "url_fonte": "https://repositorio.ufrn.br/bitstream/123456789/22585/1/ElayneKarinaPeresBatista_DISSERT.pdf",
+    "ano_fonte": 2016,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 4,
+    "titulo": "A Cruz da Cabocla",
+    "tipo": "lenda",
+    "publico": "juvenil",
+    "municipio": "Natal",
+    "mesorregiao": "leste",
+    "texto": "\"Debaixo de um cajueiro foi encontrada morta com seus dois indiozinhos.\" | \"Para marcar o local da sua morte, fincaram uma cruz de madeira.\"",
+    "palavras_chave": [
+      "cabocla",
+      "cruz",
+      "mistério",
+      "tradição oral"
+    ],
+    "fonte": "PASSARELLI, Ulisses. Santa Cruz da Cabocla. Boletim da Comissão Norte-Rio-Grandense de Folclore, Natal, n. 3, p. 6-7, dez. 1997.",
+    "url_fonte": "https://saojoaodelreitransparente.com.br/works/view/891?utm_source=chatgpt.com",
+    "ano_fonte": 1997,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 5,
+    "titulo": "A Lenda do Vaqueiro de Caicó",
+    "tipo": "lenda",
+    "publico": "livre",
+    "municipio": "Caicó",
+    "mesorregiao": "central",
+    "texto": "\"Como que por encantamento o touro bravio desapareceu.\" | \"Cumprindo a promessa o vaqueiro mandou construir a capela.\"",
+    "palavras_chave": [
+      "vaqueiro",
+      "touro",
+      "promessa",
+      "Sant'Ana",
+      "religiosidade"
+    ],
+    "fonte": "MACEDO, Helder Alexandre Medeiros de. Contribuição ao estudo da Casa-Forte do Cuó, Caicó-RN. Mneme – Revista de Humanidades, v. 6, n. 13, dez. 2004/jan. 2005, p. 155.",
+    "url_fonte": "https://periodicos.ufrn.br/mneme/article/download/276/252/756?utm_source=chatgpt.com",
+    "ano_fonte": 2005,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 6,
+    "titulo": "A Lenda da Moça Bonita",
+    "tipo": "lenda",
+    "publico": "livre",
+    "municipio": "São José do Seridó",
+    "mesorregiao": "central",
+    "texto": "\"A moça correu para a mata, onde se encantou.\" | \"Poço da Moça Bonita ou, simplesmente, Poço da Bonita.\"",
+    "palavras_chave": [
+      "moça bonita",
+      "poço",
+      "encantamento",
+      "tradição oral"
+    ],
+    "fonte": "MACEDO, Helder Alexandre Medeiros de. De forro a liberto: a trajetória de Nicolau Mendes da Cruz no sertão da Capitania do Rio Grande no século XVIII. In: MACEDO, Helder Alexandre Medeiros de; ANDRADE JÚNIOR, Lourival (org.). Cultura e sensibilidades: sertões, histórias e memórias. Caicó: Mares Editores, 2017, p. 23.",
+    "url_fonte": "https://repositorio.ufrn.br/bitstream/123456789/54636/1/CulturaSensibilidadesSertoes.pdf?utm_source=chatgpt.com",
+    "ano_fonte": 2017,
+    "licenca": "direitos_reservados"
+  },
+  {
+    "id": 7,
+    "titulo": "A Princesa Encantada da Casa de Pedra",
+    "tipo": "lenda",
+    "publico": "infantil",
+    "municipio": "Martins",
+    "mesorregiao": "oeste",
+    "texto": "\"E que há uma princesa Encantada, a lenda diz:\" | \"Que a tardezinha ela canta, Como quem canta feliz.\"",
+    "palavras_chave": [
+      "princesa",
+      "caverna",
+      "encantamento",
+      "canto"
+    ],
+    "fonte": "FRANCISCO, Antonio. Cordel cavernas. Brasília, DF: Instituto Chico Mendes – ICMBio, 2025. p. 26-27.",
+    "url_fonte": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cavernas/publicacoes/cecav_cordel_cavernas_o_carste_potiguar.pdf?utm_source=chatgpt.com",
+    "ano_fonte": 2025,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 8,
+    "titulo": "A Lenda do Salto da Onça",
+    "tipo": "lenda",
+    "publico": "livre",
+    "municipio": "Santo Antônio",
+    "mesorregiao": "agreste",
+    "texto": "\"Certa vez um caminhante topou na beira do seu caminho com uma onça enorme.\" | \"a onça errou o salto\"",
+    "palavras_chave": [
+      "onça",
+      "viajante",
+      "santo antônio",
+      "promessa"
+    ],
+    "fonte": "ONOFRE JÚNIOR, Manoel. No domínio das lendas: Santana, Martins, Caraúbas e outros. Papo Cultura, 18 jun. 2021.",
+    "url_fonte": "https://papocultura.com.br/lendas-potiguares-por-manoel-onofre-jr/?utm_source=chatgpt.com",
+    "ano_fonte": 2021,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 9,
+    "titulo": "A Lenda de Cantofa e Jandy",
+    "tipo": "lenda",
+    "publico": "juvenil",
+    "municipio": "Portalegre",
+    "mesorregiao": "oeste",
+    "texto": "\"sua neta Jandy que teria desaparecido e se encantado nas matas.\" | \"a voz da velha Cantofa e o choro de sua neta Jandy.\"",
+    "palavras_chave": [
+      "cantofa",
+      "jandy",
+      "indígenas",
+      "fonte da bica",
+      "resistência"
+    ],
+    "fonte": "ALVEAL, Carmen Margarida Oliveira; COSTA, Bruno Balbino Aires da; BARBOSA, Lívia Brenda da Silva (org.). Guia didático de história do Rio Grande do Norte: fontes, história e historiografia em sala de aula. Mossoró: Edições UERN, 2022. p. 59.",
+    "url_fonte": "https://portal.uern.br/eduern/wp-content/uploads/sites/14/2023/08/E-book-Guia-Didatico-de-Historia-do-Rio-Grande-do-Norte_-fontes-historia-e-historiografia-em-sala-de-aula-.pdf?utm_source=chatgpt.com",
+    "ano_fonte": 2022,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 10,
+    "titulo": "Nossa Senhora dos Prazeres",
+    "tipo": "lenda",
+    "publico": "livre",
+    "municipio": "Goianinha",
+    "mesorregiao": "leste",
+    "texto": "\"foi achada ali, sobre um tronco de carnaubeira uma imagem daquela santa.\" | \"era ali mesmo que a santa desejava permanecer.\"",
+    "palavras_chave": [
+      "santa",
+      "carnaubeira",
+      "igreja",
+      "religiosidade"
+    ],
+    "fonte": "ONOFRE JÚNIOR, Manoel. Nos domínios das lendas potiguares. Papo Cultura, 20 maio 2021.",
+    "url_fonte": "https://papocultura.com.br/dominios-das-lendas-potiguares/?utm_source=chatgpt.com",
+    "ano_fonte": 2021,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 11,
+    "titulo": "Dona Tecederinha",
+    "tipo": "conto",
+    "publico": "livre",
+    "municipio": "Água Nova",
+    "mesorregiao": "oeste",
+    "texto": "\"Ele tomou banho e se transformou no príncipe, deixando a bacia cheia de ouro.\" | \"Então botaram uma navalha envenenada na janela\"",
+    "palavras_chave": [
+      "magia",
+      "princesa",
+      "príncipe",
+      "encantamento",
+      "tradição oral"
+    ],
+    "fonte": "BEZERRA, Keutre Gláudia da Conceição Soares; SAMPAIO, Maria Lúcia Pessoa; RODRIGUES, Lílian de Oliveira. Memória e identidade na literatura de tradição oral. Palimpsesto, Rio de Janeiro, v. 17, n. 27, p. 189-204, 2018.",
+    "url_fonte": "https://www.e-publicacoes.uerj.br/palimpsesto/article/view/38381",
+    "ano_fonte": 2018,
+    "licenca": "cc_by"
+  },
+  {
+    "id": 12,
+    "titulo": "Os Dois Cumpade",
+    "tipo": "conto",
+    "publico": "juvenil",
+    "municipio": "Água Nova",
+    "mesorregiao": "oeste",
+    "texto": "\"Era uma vez dois cumpade né?\" | \"Eles correram tudim com medo os ladrão.\"",
+    "palavras_chave": [
+      "compadres",
+      "dinheiro",
+      "ladrões",
+      "esperteza",
+      "humor"
+    ],
+    "fonte": "BEZERRA, Keutre Gláudia da Conceição Soares. No fantástico palco da memória: histórias de Trancoso e construção da identidade na cultura popular. Dissertação (Mestrado em Letras) – UERN, Pau dos Ferros, 2011, p. 125-126.",
+    "url_fonte": "https://www.uern.br/controledepaginas/ppgl-dissertacoes-defendidas-2011/arquivos/0722dissertacao_de_keutre_glaudia_da_conceicao_soares.pdf",
+    "ano_fonte": 2011,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 13,
+    "titulo": "O Pato Galo",
+    "tipo": "conto",
+    "publico": "juvenil",
+    "municipio": "Água Nova",
+    "mesorregiao": "oeste",
+    "texto": "\"Era um meninozinho né!? era bem pobrezinho não tinha nada\" | \"Quando deu fé tava o sobrado todo de ouro.\"",
+    "palavras_chave": [
+      "pobreza",
+      "esperteza",
+      "magia",
+      "galinha",
+      "ouro"
+    ],
+    "fonte": "BEZERRA, Keutre Gláudia da Conceição Soares. No fantástico palco da memória: histórias de Trancoso e construção da identidade na cultura popular. Dissertação (Mestrado em Letras) – UERN, Pau dos Ferros, 2011, p. 140 e 143.",
+    "url_fonte": "https://www.uern.br/controledepaginas/ppgl-dissertacoes-defendidas-2011/arquivos/0722dissertacao_de_keutre_glaudia_da_conceicao_soares.pdf",
+    "ano_fonte": 2011,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 14,
+    "titulo": "Visões de Fogo",
+    "tipo": "causo",
+    "publico": "juvenil",
+    "municipio": "Nísia Floresta",
+    "mesorregiao": "leste",
+    "texto": "\"aí tinha um fogo e três homens na beira do fogo.\" | \"Quando eu mudei a vista, acabou-se o fogo...\"",
+    "palavras_chave": [
+      "fogo",
+      "mistério",
+      "aparição",
+      "pescadores",
+      "noite"
+    ],
+    "fonte": "FONSECA, Ana Cláudia Mafra da. Histórias de pescador: as culturas populares nas redes das narrativas (Papary, Nísia Floresta-RN). Natal: IFRN Editora, 2009, p. 297.",
+    "url_fonte": "https://memoria.ifrn.edu.br/bitstream/handle/1044/1002/Historias%20de%20Pescador%20-%20Ebook.pdf?isAllowed=y&sequence=1",
+    "ano_fonte": 2009,
+    "licenca": "direitos_reservados"
+  },
+  {
+    "id": 15,
+    "titulo": "O Tacho de Ouro",
+    "tipo": "causo",
+    "publico": "livre",
+    "municipio": "Nísia Floresta",
+    "mesorregiao": "leste",
+    "texto": "\"Era um tacho cheio de garrafa.\" | \"Agora aquelas garrafa tudo cheio de ouro em pó.\"",
+    "palavras_chave": [
+      "ouro",
+      "tesouro",
+      "pescadores",
+      "garrafas",
+      "encantamento"
+    ],
+    "fonte": "FONSECA, Ana Cláudia Mafra da. Histórias de pescador: as culturas populares nas redes das narrativas (Papary, Nísia Floresta-RN). Natal: IFRN Editora, 2009, p. 150.",
+    "url_fonte": "https://memoria.ifrn.edu.br/bitstream/handle/1044/1002/Historias%20de%20Pescador%20-%20Ebook.pdf?isAllowed=y&sequence=1",
+    "ano_fonte": 2009,
+    "licenca": "direitos_reservados"
+  },
+  {
+    "id": 16,
+    "titulo": "Haja-Pau",
+    "tipo": "causo",
+    "publico": "juvenil",
+    "municipio": "Nísia Floresta",
+    "mesorregiao": "leste",
+    "texto": "\"Haja pau! Haja pau! Haja pau!\" | \"A gente escuta as voz, mas ninguém vê ele.\"",
+    "palavras_chave": [
+      "pescadores",
+      "vozes",
+      "assombração",
+      "maldição",
+      "mangue"
+    ],
+    "fonte": "FONSECA, Ana Cláudia Mafra da. Histórias de pescador: as culturas populares nas redes das narrativas (Papary, Nísia Floresta-RN). Natal: IFRN Editora, 2009, p. 219-220.",
+    "url_fonte": "https://memoria.ifrn.edu.br/bitstream/handle/1044/1002/Historias%20de%20Pescador%20-%20Ebook.pdf?isAllowed=y&sequence=1",
+    "ano_fonte": 2009,
+    "licenca": "direitos_reservados"
+  },
+  {
+    "id": 17,
+    "titulo": "A Anta Esfolada",
+    "tipo": "mito",
+    "publico": "juvenil",
+    "municipio": "Nova Cruz",
+    "mesorregiao": "agreste",
+    "texto": "\"Existia no território uma anta com espírito maligno.\" | \"O animal não mais apareceu\"",
+    "palavras_chave": [
+      "anta",
+      "caçador",
+      "cruz",
+      "maldição",
+      "origem do município"
+    ],
+    "fonte": "CÂMARA MUNICIPAL DE NOVA CRUZ. Resumo da história do Município de Nova Cruz. Nova Cruz, 2019.",
+    "url_fonte": "https://www.novacruz.rn.leg.br/sobre/historia",
+    "ano_fonte": 2019,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 18,
+    "titulo": "O Papa-Figo",
+    "tipo": "mito",
+    "publico": "juvenil",
+    "municipio": "Natal",
+    "mesorregiao": "leste",
+    "texto": "\"Segundo uma lenda a viúva Machado seria um Papa-Figo\" | \"leva um enorme saco nas costas.\"",
+    "palavras_chave": [
+      "papa-figo",
+      "medo",
+      "crianças",
+      "homem do saco",
+      "folclore"
+    ],
+    "fonte": "ESTÁCIO, Mércia Maria de Santi. Brincar, atividade humana e ferramenta pedagógica no contexto escolar da região metropolitana de Natal. Tese (Doutorado em Ciências Sociais) – Universidade Federal do Rio Grande do Norte, Natal, 2014, p. 86.",
+    "url_fonte": "https://www2.natal.rn.gov.br/bvn/publicacoes/MerciaMSE_TESE.pdf",
+    "ano_fonte": 2014,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 19,
+    "titulo": "Chuva de Balas",
+    "tipo": "cordel",
+    "publico": "livre",
+    "municipio": "Mossoró",
+    "mesorregiao": "oeste",
+    "texto": "\"Eu sou mossoroense\" | \"E vou contar a história\" | \"Que foi o Rei do cangaço\"",
+    "palavras_chave": [
+      "lampião",
+      "cangaço",
+      "resistência",
+      "mossoró",
+      "história"
+    ],
+    "fonte": "TAVARES, Edgley Freire; REBOUÇAS, Marcela Aianne. Uma análise discursiva do cordel Chuva de Balas, de Gualter Alencar: sintaxe, sentido e historicidade. Contribuciones a las Ciencias Sociales, 2021. DOI: 10.51896/CCS/BPGH2043.",
+    "url_fonte": "https://dialnet.unirioja.es/descarga/articulo/9547261.pdf",
+    "ano_fonte": 2021,
+    "licenca": "desconhecida"
+  },
+  {
+    "id": 20,
+    "titulo": "O Feiticeiro do Sal",
+    "tipo": "cordel",
+    "publico": "livre",
+    "municipio": "Mossoró",
+    "mesorregiao": "oeste",
+    "texto": "\"Nas noites que o sono foge,\" | \"A minha mente descansa\"",
+    "palavras_chave": [
+      "feiticeiro",
+      "sal",
+      "magia",
+      "economia",
+      "crítica social"
+    ],
+    "fonte": "MELO, Antônio Francisco Teixeira de. O Feiticeiro do Sal. Editora Queima-Bucha, setembro de 2006. Acervo da Fundação Joaquín Díaz, coleção de folhetos de cordel, PL 5154.",
+    "url_fonte": "https://www.funjdiaz.net/pliegos1.php?pag=258&pagina=",
+    "ano_fonte": 2006,
+    "licenca": "desconhecida"
+  }
+]
