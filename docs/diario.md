@@ -248,3 +248,117 @@ A publicação da revisão permanece pendente, pois o Pull Request ainda não fo
 - Comparar os erros identificados pelo validador com o gabarito do gerador, quando disponível.
 - Registrar os resultados e as evidências dos testes de integração.
 - Organizar os resultados para utilização no RCC.
+
+## Sprint 3 — Integração, testes e documentação final (04/12 a 10/12/2026)
+
+### Objetivos
+
+- Integrar os programas desenvolvidos pelos integrantes da equipe.
+- Validar o catálogo completo de narrativas populares do RN.
+- Converter o catálogo de CSV para JSON e verificar a equivalência dos dados.
+- Avaliar o funcionamento do validador com bases fictícias de diferentes tamanhos.
+- Consolidar os resultados e atualizar a documentação do projeto.
+
+### Atividades realizadas
+
+- Conclusão da entrega da Sprint 2 por meio do Pull Request #6, integrado à branch `develop`.
+- Integração dos códigos do conversor, do verificador JSON e do gerador de narrativas fictícias.
+- Criação da branch `feature/integracao` para a entrega da Sprint 3.
+- Validação do catálogo completo de 20 narrativas.
+- Registro do relatório de validação anterior à conferência final.
+- Conversão do catálogo de CSV para JSON.
+- Verificação da equivalência entre os registros do CSV e do JSON.
+- Geração de bases fictícias com 100 e 1.000 narrativas, utilizando a semente aleatória 42.
+- Comparação dos relatórios do validador com os gabaritos produzidos pelo gerador.
+- Registro das evidências dos testes de integração.
+- Elaboração do arquivo `resultados/resumo.md`.
+- Atualização do README com requisitos, instruções de execução, resultados e limitações do projeto.
+- Reprodução dos testes em um diretório de trabalho separado, com um novo ambiente virtual.
+- Consolidação dos resultados e conclusão da escrita do RCC.
+
+### Resultados obtidos
+
+| Indicador | Resultado |
+|---|---:|
+| Narrativas reais catalogadas | 20 |
+| Fontes utilizadas | 15 |
+| Municípios contemplados | 12 |
+| Mesorregiões contempladas | 4 |
+| Tipos de narrativas | 5 |
+| Erros no catálogo antes da conferência final | 0 |
+| Erros no catálogo após a conferência final | 0 |
+| Narrativas convertidas para JSON | 20 |
+| Diferenças entre CSV e JSON | 0 |
+| Erros identificados na planilha de teste | 7 de 7 |
+| Erros identificados na base fictícia de 100 narrativas | 9 de 9 |
+| Erros identificados na base fictícia de 1.000 narrativas | 94 de 94 |
+
+### Testes de integração
+
+O validador realizou a leitura das 20 narrativas do catálogo real sem identificar erros nas regras implementadas.
+
+O conversor produziu um arquivo JSON com as 20 narrativas. O verificador confirmou a equivalência dos registros entre os dois formatos, sem identificar diferenças.
+
+Na base fictícia de 100 narrativas, foram inseridos 9 erros intencionais, todos identificados pelo validador.
+
+Na base fictícia de 1.000 narrativas, foram inseridos 94 erros intencionais, também identificados integralmente.
+
+A comparação dos relatórios de erros com os respectivos gabaritos, utilizando o comando `Compare-Object` do PowerShell, não apresentou divergências.
+
+### Teste de reprodução dos resultados — 10/12/2026
+
+Foi criado um diretório de trabalho separado a partir da branch `develop`, utilizando o recurso `git worktree`, para testar as instruções de execução do README em um novo ambiente virtual.
+
+Durante a configuração, foi identificada uma dificuldade relacionada à disponibilidade do comando `python` no PATH do Windows. O problema foi contornado utilizando o executável do Python do ambiente virtual original para criar o novo ambiente.
+
+As dependências foram instaladas com sucesso por meio do arquivo `requirements.txt`.
+
+Ambiente utilizado:
+
+- Sistema operacional: Windows.
+- Terminal: PowerShell.
+- Python: 3.15.2.
+- Matplotlib: 3.11.2.
+
+Foram executados novamente os testes de validação, geração de estatísticas, conversão para JSON, verificação dos dados e geração e validação das bases fictícias.
+
+Todos os testes reproduziram os resultados esperados.
+
+O requisito de disponibilidade do Python no PATH foi acrescentado ao README.
+
+### Evidências registradas
+
+- `docs/evidencias/s3_validacao_catalogo_real.png`
+- `docs/evidencias/s3_conversao_verificacao_json.png`
+- `docs/evidencias/s3_teste_fake_100.png`
+- `docs/evidencias/s3_teste_fake_1000.png`
+
+### Arquivos produzidos ou atualizados
+
+- `dados/narrativas.json`
+- `resultados/erros_narrativas_antes.csv`
+- `resultados/erros_narrativas.csv`
+- `resultados/erros_fake_100.csv`
+- `resultados/erros_fake_1000.csv`
+- `resultados/resumo.md`
+- `README.md`
+- `docs/diario.md`
+
+As bases fictícias e seus gabaritos permanecem na pasta `dados/fake/`, ignorada pelo Git, podendo ser reproduzidos por meio do gerador.
+
+### Limitações identificadas
+
+- A ausência de erros de validação não garante a exatidão histórica ou cultural das narrativas.
+- A conferência integral dos trechos e das condições de licenciamento das fontes permanece como possibilidade de trabalho futuro.
+- O catálogo apresenta uma quantidade limitada de narrativas e não contempla todos os municípios do Rio Grande do Norte.
+- Os resultados dos testes com bases fictícias correspondem aos erros inseridos pelo gerador nas condições testadas.
+
+### Pendências finais
+
+- Confirmação da publicação da revisão do Pull Request #4, do Samuel.
+- Publicação do comentário de revisão e dos resultados dos testes de integração no Pull Request #5, do Gleidson, em 10/12/2026, após a integração.
+- Realizar a conferência final dos arquivos da Sprint 3.
+- Registrar os commits finais.
+- Enviar a branch `feature/integracao` ao GitHub.
+- Abrir o Pull Request para a branch `develop`.
+- Comunicar a entrega à equipe e ao orientador.

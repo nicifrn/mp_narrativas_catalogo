@@ -66,4 +66,199 @@ mp_narrativas_catalogo/
 
 ## Como rodar
 
-*(O Ítalo completa esta seção na Sprint 3 com o passo a passo para gerar todas as saídas do zero.)*
+### 1. Requisitos
+
+- Git;
+- Python 3 (testado com a versão 3.15.2), disponível no PATH do sistema;
+- Pip;
+- Matplotlib (instalado pelo arquivo `requirements.txt`).
+
+### 2. Instalação
+
+Clone o repositório:
+
+```powershell
+git clone -b develop https://github.com/nicifrn/mp_narrativas_catalogo.git
+cd mp_narrativas_catalogo
+```
+
+Crie e ative o ambiente virtual no Windows (PowerShell):
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+Instale as dependências:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Todos os comandos seguintes devem ser executados na raiz do repositório.
+
+### 3. Validação do catálogo real
+
+Execute o validador:
+
+```powershell
+python scripts/validar.py dados/narrativas.csv
+```
+
+Resultado esperado:
+
+- Narrativas lidas: 20;
+- Erros encontrados: 0.
+
+O relatório é salvo em `resultados/erros_narrativas.csv`.
+
+O relatório da validação inicial está preservado em `resultados/erros_narrativas_antes.csv`.
+
+### 4. Geração das estatísticas
+
+```powershell
+python scripts/estatisticas.py dados/narrativas.csv
+```
+
+Arquivos gerados:
+
+- `resultados/estatisticas.txt`;
+- `resultados/grafico_tipo.png`;
+- `resultados/grafico_mesorregiao.png`.
+
+### 5. Conversão do catálogo para JSON
+
+```powershell
+python scripts/converter.py dados/narrativas.csv dados/narrativas.json
+```
+
+O arquivo convertido é salvo em `dados/narrativas.json`.
+
+### 6. Verificação do JSON
+
+```powershell
+python scripts/verificar_json.py dados/narrativas.csv dados/narrativas.json
+```
+
+Resultado esperado:
+
+```text
+Narrativas no CSV: 20
+Narrativas no JSON: 20
+Diferenças: 0
+```
+
+### 7. Teste do validador com erros intencionais
+
+```powershell
+python scripts/validar.py dados/teste_validador.csv
+```
+
+Resultado esperado: 8 narrativas lidas e 7 erros encontrados.
+
+O relatório é salvo em `resultados/erros_teste_validador.csv`.
+
+### 8. Teste com 100 narrativas fictícias
+
+Gere a base fictícia:
+
+```powershell
+python scripts/gerar_fake.py 100
+```
+
+Execute o validador:
+
+```powershell
+python scripts/validar.py dados/fake/fake_100.csv
+```
+
+Compare o relatório com o gabarito:
+
+```powershell
+Compare-Object (Get-Content dados/fake/fake_100_gabarito.csv) (Get-Content resultados/erros_fake_100.csv)
+```
+
+Resultado esperado: 9 erros inseridos pelo gerador e 9 erros encontrados pelo validador.
+
+O comando de comparação não deve apresentar nenhuma saída.
+
+### 9. Teste com 1.000 narrativas fictícias
+
+Gere a base fictícia:
+
+```powershell
+python scripts/gerar_fake.py 1000
+```
+
+Execute o validador:
+
+```powershell
+python scripts/validar.py dados/fake/fake_1000.csv
+```
+
+Compare o relatório com o gabarito:
+
+```powershell
+Compare-Object (Get-Content dados/fake/fake_1000_gabarito.csv) (Get-Content resultados/erros_fake_1000.csv)
+```
+
+Resultado esperado: 94 erros inseridos pelo gerador e 94 erros encontrados pelo validador.
+
+O comando de comparação não deve apresentar nenhuma saída.
+
+O gerador utiliza uma semente fixa (42), permitindo reproduzir as bases fictícias. O diretório `dados/fake/` não é versionado no Git, pois seus arquivos podem ser gerados novamente.
+
+## Resultados
+
+| Indicador | Resultado |
+|---|---|
+| Narrativas reais catalogadas | 20 |
+| Fontes utilizadas | 15 |
+| Municípios contemplados | 12 |
+| Mesorregiões contempladas | 4 |
+| Tipos de narrativas | 5 |
+| Erros na validação inicial | 0 |
+| Erros na validação final | 0 |
+| Registros convertidos para JSON | 20 |
+| Diferenças entre CSV e JSON | 0 |
+| Erros detectados na base fictícia de 100 registros | 9 de 9 |
+| Erros detectados na base fictícia de 1.000 registros | 94 de 94 |
+
+### Distribuição das narrativas por tipo
+
+![Distribuição por tipo](resultados/grafico_tipo.png)
+
+### Distribuição das narrativas por mesorregião
+
+![Distribuição por mesorregião](resultados/grafico_mesorregiao.png)
+
+## Documentação dos resultados
+
+- [Catálogo em CSV](dados/narrativas.csv)
+- [Catálogo em JSON](dados/narrativas.json)
+- [Formato da planilha](docs/formato_planilha.md)
+- [Fontes consultadas](docs/fontes_consultadas.md)
+- [Diário de desenvolvimento](docs/diario.md)
+- [Fichamentos das leituras](docs/leituras.md)
+- [Resumo dos resultados](resultados/resumo.md)
+- [Relatório de estatísticas](resultados/estatisticas.txt)
+- [Evidências dos testes](docs/evidencias/)
+
+## Direitos autorais
+
+O catálogo registra de dois a três trechos curtos de cada narrativa, acompanhados da identificação da fonte, observando o art. 46, inciso III, da Lei nº 9.610/1998, relativo à citação de passagens de obras para fins de estudo, crítica ou polêmica, na medida justificada para o fim a atingir.
+
+A inclusão de uma narrativa no catálogo não implica autorização para a reprodução integral da obra original.
+
+A legislação pode ser consultada em:
+
+https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+
+## Limitações
+
+- O catálogo constitui uma amostra de 20 narrativas populares do Rio Grande do Norte.
+- As narrativas são representadas por trechos curtos, e não por seus textos integrais.
+- A classificação por tipo e público foi realizada por uma única pessoa.
+- O validador não verifica automaticamente a fidelidade dos trechos, as licenças ou a correspondência entre município e mesorregião.
+- A conferência integral dos trechos e das licenças permanece pendente.
+- O catálogo ainda não foi incorporado ao banco de dados da plataforma Narrativas.
